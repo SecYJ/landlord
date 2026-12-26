@@ -1,0 +1,26 @@
+{
+  "name": "lantern-landlord",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "燈市鬥地主 — 完全離線的單機鬥地主，內建高強度 AI",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node scripts/serve.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "benchmark": "node scripts/benchmark.ts",
+    "ladder": "node scripts/benchmark.ts --ladder",
+    "e2e": "node scripts/e2e.mjs",
+    "check:offline": "node scripts/check-offline.mjs",
+    "verify": "npm run typecheck && npm test && npm run build && npm run check:offline && npm run benchmark && npm run e2e"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
